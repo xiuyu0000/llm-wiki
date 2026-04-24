@@ -5,6 +5,14 @@
 > 操作类型：ingest, update, query, lint, create, archive, delete
 > 当条目超过 500 条时轮换：重命名为 `log-YYYY.md`，新建空白文件。
 
+## [2026-04-24] lint | wiki quality check + wikilink repair
+- Tool: ~/.hermes/scripts/wiki_lint.py — broken link detection, orphan page detection, tag validation
+- Git init + initial commit: 739072b
+- Wikilink format: all converted from display-name to slug format (e.g. [[Illusion of Clarity]] → [[illusion-of-clarity]])
+- Orphan pages fixed: predictive-mind, alhazens-method, gut-decision-matrix (all now have incoming links)
+- Remaining broken links: 9 wikilinks pointing to concepts not yet ingested (metacognition, experimental-mindset, zettelkasten, processing-fluency, autocomplete-culture, attention) — future ingest debt
+- Commit: 427ebd4
+
 ## [2026-04-24] ingest | The Marginalian batch (2 sources)
 - Sources selected for wiki relevance: Alhazen (critical thinking), Andy Clark (predictive mind)
 - Raw files created:
