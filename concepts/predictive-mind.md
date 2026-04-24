@@ -50,7 +50,7 @@ For personal knowledge management:
 
 ## Related Concepts
 
-- [[Illusion of Clarity]] — the prediction machine generates confident but incomplete models
-- [[Generation Effect]] — forcing predictions to be expressed exposes their errors
+- [[illusion-of-clarity]] — the prediction machine generates confident but incomplete models
+- [[generation-effect]] — forcing predictions to be expressed exposes their errors
 - [[Metacognition]] — monitoring the gap between predictions and outcomes
 - [[Attention]] — attention itself is shaped by predictions, not just a neutral lens

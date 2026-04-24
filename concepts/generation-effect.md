@@ -29,6 +29,6 @@ The implication for knowledge management:
 
 ## Related Concepts
 
-- [[Illusion of Clarity]] — generation exposes the gaps that passive learning hides
-- [[Spaced Repetition]] — complementary mechanism for long-term retention
-- [[Writing to Learn]] — the broader practice of writing as a tool for understanding
+- [[illusion-of-clarity]] — generation exposes the gaps that passive learning hides
+- [[alhazens-method]] — critical thinking is what you apply when generation reveals your gaps
+- [[gut-decision-matrix]] — the framework for distinguishing which instincts are worth trusting

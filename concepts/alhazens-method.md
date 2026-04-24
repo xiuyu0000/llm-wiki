@@ -44,10 +44,10 @@ When maintaining a personal wiki or knowledge base, Alhazen's method applies to 
 - When adding a new note, **actively try to disprove** or challenge it before accepting it
 - **Reread your past notes with suspicion** — not as established truth but as claims to test
 - When synthesizing sources, look for **conflicting evidence** rather than only confirming evidence
-- The gap between confidence in a note and the actual quality of its evidence mirrors the [[Illusion of Clarity]]
+- The gap between confidence in a note and the actual quality of its evidence mirrors the [[illusion-of-clarity]]
 
 ## Related Concepts
 
-- [[Illusion of Clarity]] — the cognitive bias Alhazen's method directly counters
-- [[Generation Effect]] — creating your own understanding vs. passively accepting
+- [[illusion-of-clarity]] — the cognitive bias Alhazen's method directly counters
+- [[generation-effect]] — creating your own understanding vs. passively accepting
 - [[Metacognition]] — the broader practice of monitoring one's own thinking processes

@@ -40,6 +40,7 @@ This introduces:
 
 ## Related Concepts
 
-- [[Compensatory Control]] — the psychological mechanism driving the dilemma
-- [[Tiny Experiments]] — the practical protocol for escaping the loop
+- [[compensatory-control]] — the psychological mechanism driving the dilemma
+- [[predictive-mind]] — the AI amplifies this dilemma by making starting feel like predicting success
+- [[tiny-experiments]] — the practical protocol for escaping the loop
 - [[Autocomplete Culture]] — the broader cultural shift this represents

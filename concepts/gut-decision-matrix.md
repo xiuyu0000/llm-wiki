@@ -34,4 +34,4 @@ Knowledge workers constantly make decisions without full information. The matrix
 ## Related Concepts
 
 - [[Metacognition]] — the broader practice of monitoring your own thinking processes
-- [[Tiny Experiments]] — when a decision is unclear, experiments can test hypotheses before committing
+- [[tiny-experiments]] — when a decision is unclear, experiments can test hypotheses before committing

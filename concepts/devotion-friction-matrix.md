@@ -40,6 +40,7 @@ This maps onto **harmonious passion**: engagement freely chosen and integrated i
 
 ## Related Concepts
 
-- [[Tiny Experiments]] — the experimental protocol for finding your friction reducers
-- [[Somatic Regulation]] — using the body to shift state when friction feels insurmountable
-- [[Compensatory Control]] — when high-friction devotion becomes control rather than curiosity
+- [[tiny-experiments]] — the experimental protocol for finding your friction reducers
+- [[predictive-mind]] — friction often comes from predicted failure before any actual attempt
+- [[somatic-regulation]] — using the body to shift state when friction feels insurmountable
+- [[compensatory-control]] — when high-friction devotion becomes control rather than curiosity

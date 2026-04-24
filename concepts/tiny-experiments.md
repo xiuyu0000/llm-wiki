@@ -52,7 +52,7 @@ Tiny experiments are particularly relevant for anyone building a knowledge base 
 
 ## Related Concepts
 
-- [[Compensatory Control]] — the opposite mindset: trying to control rather than experiment
-- [[Omnipotence Dilemma]] — the problem tiny experiments solve in the age of AI
-- [[Devotion-Friction Matrix]] — designing systems for consistent action
+- [[compensatory-control]] — the opposite mindset: trying to control rather than experiment
+- [[omnipotence-dilemma]] — the problem tiny experiments solve in the age of AI
+- [[devotion-friction-matrix]] — designing systems for consistent action
 - [[Experimental Mindset]] — the broader philosophy of treating life as a series of experiments

@@ -39,6 +39,6 @@ Control doesn't just keep us stuck in our circumstances — it keeps us stuck in
 
 ## Related Concepts
 
-- [[Tiny Experiments]] — the alternative: letting go of control in favor of curiosity
-- [[Omnipotence Dilemma]] — modern context where compensatory control is especially seductive
+- [[tiny-experiments]] — the alternative: letting go of control in favor of curiosity
+- [[omnipotence-dilemma]] — modern context where compensatory control is especially seductive
 - [[Experimental Mindset]] — the broader philosophical alternative

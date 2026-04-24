@@ -47,6 +47,6 @@ After shifting state, spend 1-2 sentences reflecting: what kind of stuckness was
 
 ## Related Concepts
 
-- [[Devotion-Friction Matrix]] — when stuckness is about friction rather than nervous system state
+- [[devotion-friction-matrix]] — when stuckness is about friction rather than nervous system state
 - [[Metacognition]] — the reflective layer that makes somatic regulation a learning system
-- [[Tiny Experiments]] — the protocol for testing which somatic interventions work for you
+- [[tiny-experiments]] — the protocol for testing which somatic interventions work for you
