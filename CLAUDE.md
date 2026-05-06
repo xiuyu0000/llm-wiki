@@ -63,7 +63,7 @@ Layer 3: SCHEMA.md   — 约定与规范，wiki 的"宪法"
 ### 4.1 Ingest（摄取）
 
 **触发条件**：
-- RSS 自动发现新文章（blogwatcher 每日扫描）
+- RSS 自动发现新文章（blogwatcher 每日扫描 → cron job 自动触发）
 - 用户发送带 `【LLM WIKI Sources】` 标签的内容
 - 手动调研（用户要求）
 
@@ -76,6 +76,7 @@ Layer 3: SCHEMA.md   — 约定与规范，wiki 的"宪法"
 6. 建立双向链接
 7. 更新 `index.md`（新页面添加）
 8. 追加 `log.md`
+9. **Git 提交并推送到远程仓库**（仅当有变更时自动执行）
 
 **Ingest 输出标准**：
 ```
@@ -212,13 +213,16 @@ concepts/[slug].md
 
 ### 7.3 版本控制
 
-Wiki 内容应纳入 Git 版本控制：
+Wiki 内容已纳入 Git 版本控制，远程仓库：`git@github.com:xiuyu0000/llm-wiki.git`
+
 ```bash
 cd ~/wiki
-git init  # 尚未初始化
-git add .
-git commit -m "ingest: new concept - predictive-mind"
+git add -A
+git commit -m "ingest: $(date +%Y-%m-%d) — description"
+git push origin main
 ```
+
+Cron job 会在每日摄入完成后自动执行上述流程（仅在有变更时）。
 
 ---
 
