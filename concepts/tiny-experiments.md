@@ -56,3 +56,4 @@ Tiny experiments are particularly relevant for anyone building a knowledge base 
 - [[omnipotence-dilemma]] — the problem tiny experiments solve in the age of AI
 - [[devotion-friction-matrix]] — designing systems for consistent action
 - [[Experimental Mindset]] — the broader philosophy of treating life as a series of experiments
+- [[productive-constraints]] — designing bounded, short-duration protocols is a way of applying productive constraints to behavior

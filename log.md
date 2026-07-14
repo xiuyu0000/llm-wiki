@@ -5,6 +5,17 @@
 > 操作类型：ingest, update, query, lint, create, archive, delete
 > 当条目超过 500 条时轮换：重命名为 `log-YYYY.md`，新建空白文件。
 
+## [2026-07-14] ingest | Ingested 3 new core concepts from RSS feeds
+- Sources:
+  - raw/articles/reading-as-self-discovery-themarginalian-2026-07-06.md
+  - raw/articles/productive-constraints-artofmanliness-2026-05-12.md
+  - raw/articles/creative-forgetting-themarginalian-2026-05-26.md
+- Concepts created:
+  - concepts/reading-as-self-discovery.md
+  - concepts/productive-constraints.md
+  - concepts/creative-forgetting.md
+- Updated index.md and linked these pages bi-directionally as per schema.
+
 ## [2026-04-24] lint | wiki quality check + wikilink repair
 - Tool: ~/.hermes/scripts/wiki_lint.py — broken link detection, orphan page detection, tag validation
 - Git init + initial commit: 739072b

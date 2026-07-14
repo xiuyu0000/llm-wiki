@@ -48,3 +48,4 @@ The discomfort is the signal — it reveals exactly where understanding ends and
 - [[predictive-mind]] — the brain's prediction machine generates the confident feeling of understanding even when models are incomplete
 - [[Processing Fluency]] — the mechanism behind familiarity-as-understanding
 - [[Metacognition]] — the broader practice of monitoring your own thinking
+- [[reading-as-self-discovery]] — passive reading can create the illusion of understanding, which is broken only when we read ourselves and write our own thoughts
