@@ -2,7 +2,7 @@
 
 > 内容目录。所有 wiki 页面按类型列出并附一句话摘要。
 > 阅读此文件可快速找到任意查询的相关页面。
-> Last updated: 2026-07-14 | Total pages: 13
+> Last updated: 2026-07-14 | Total pages: 14
 
 ## Entities
 <!-- 实体页面：人物、组织、产品 -->
@@ -13,6 +13,7 @@
 - [[compensatory-control]] — 通过创建结构来对抗失控感；短期舒适、长期陷阱
 - [[creative-forgetting]] — 记忆源标记的模糊与遗忘是创造性重组与融合的前提；记忆非静态录制而是动态建构
 - [[devotion-friction-matrix]] — 热情×摩擦力四象限；高热情+低摩擦=心流
+- [[easy-discipline]] — 易行自律；精心设计任务环境与微观动作，将消耗性的“吃苦”转化为顺应人性的、游戏化的主动渴望
 - [[generation-effect]] — 主动生成（重写/自述）比被动阅读记得更久；Zettelkasten 的科学基础
 - [[gut-decision-matrix]] — 区分本能与直觉并据此决定信任程度的决策框架
 - [[illusion-of-clarity]] — 误以为自己理解了的认知偏差；三机制：浅层模型、熟悉度误解、Google效应

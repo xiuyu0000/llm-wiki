@@ -5,6 +5,13 @@
 > 操作类型：ingest, update, query, lint, create, archive, delete
 > 当条目超过 500 条时轮换：重命名为 `log-YYYY.md`，新建空白文件。
 
+## [2026-07-15] ingest | Ingested Easy Discipline concept from RSS feeds
+- Source:
+  - raw/articles/easy-discipline-artofmanliness-2026-07-14.md
+- Concept created:
+  - concepts/easy-discipline.md
+- Updated index.md and linked these pages bi-directionally as per schema.
+
 ## [2026-07-14] ingest | Ingested 3 new core concepts from RSS feeds
 - Sources:
   - raw/articles/reading-as-self-discovery-themarginalian-2026-07-06.md

@@ -44,3 +44,4 @@ This maps onto **harmonious passion**: engagement freely chosen and integrated i
 - [[predictive-mind]] — friction often comes from predicted failure before any actual attempt
 - [[somatic-regulation]] — using the body to shift state when friction feels insurmountable
 - [[compensatory-control]] — when high-friction devotion becomes control rather than curiosity
+- [[easy-discipline]] — making the path enjoyable and low-friction, converting forced effort into playful motivation

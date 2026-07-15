@@ -57,3 +57,4 @@ Tiny experiments are particularly relevant for anyone building a knowledge base 
 - [[devotion-friction-matrix]] — designing systems for consistent action
 - [[Experimental Mindset]] — the broader philosophy of treating life as a series of experiments
 - [[productive-constraints]] — designing bounded, short-duration protocols is a way of applying productive constraints to behavior
+- [[easy-discipline]] — using "one-action goals" to lower start friction and make consistency feel like play
