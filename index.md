@@ -2,12 +2,14 @@
 
 > 内容目录。所有 wiki 页面按类型列出并附一句话摘要。
 > 阅读此文件可快速找到任意查询的相关页面。
-> Last updated: 2026-07-14 | Total pages: 14
+> Last updated: 2026-08-01 | Total pages: 15
 
 ## Entities
 <!-- 实体页面：人物、组织、产品 -->
 
 ## Concepts
+
+- [[abilene-paradox]] — 阿比林悖论；由于群体成员不愿公开发表反对意见，导致全体共同做出一项所有人均反对的错误决策
 
 - [[alhazens-method]] — 11世纪批判性思维方法；主动反驳而非确认；科学方法先驱
 - [[compensatory-control]] — 通过创建结构来对抗失控感；短期舒适、长期陷阱

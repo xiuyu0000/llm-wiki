@@ -5,6 +5,14 @@
 > 操作类型：ingest, update, query, lint, create, archive, delete
 > 当条目超过 500 条时轮换：重命名为 `log-YYYY.md`，新建空白文件。
 
+## [2026-08-01] ingest | Ingested Abilene Paradox concept from RSS scan
+- Source:
+  - raw/articles/abilene-paradox-artofmanliness-2026-07-27.md
+- Concept created:
+  - concepts/abilene-paradox.md
+- Updated index.md and established bi-directional wikilinks.
+- Classified 7 B-level articles for user review and 14 C-level articles skipped.
+
 ## [2026-07-15] ingest | Ingested Easy Discipline concept from RSS feeds
 - Source:
   - raw/articles/easy-discipline-artofmanliness-2026-07-14.md
