@@ -2,7 +2,7 @@
 
 > 内容目录。所有 wiki 页面按类型列出并附一句话摘要。
 > 阅读此文件可快速找到任意查询的相关页面。
-> Last updated: 2026-08-01 | Total pages: 15
+> Last updated: 2026-08-14 | Total pages: 16
 
 ## Entities
 <!-- 实体页面：人物、组织、产品 -->
@@ -20,6 +20,7 @@
 - [[gut-decision-matrix]] — 区分本能与直觉并据此决定信任程度的决策框架
 - [[illusion-of-clarity]] — 误以为自己理解了的认知偏差；三机制：浅层模型、熟悉度误解、Google效应
 - [[omnipotence-dilemma]] — AI时代启动成本趋零导致的开多终少现象；三层恶性循环
+- [[polyvagal-theory]] — 多迷走神经理论；腹侧/背侧通路与神经察觉；叙事跟随状态，安全先于认知
 - [[predictive-mind]] — 大脑不是接收器而是预测机；感知即推理；预期塑造现实
 - [[productive-constraints]] — 刻意设计的边界与限制能激发创造力、聚焦注意力，避免无限制自由带来的决策瘫痪
 - [[reading-as-self-discovery]] — 阅读并非被动灌输，而是构建通往内心的秘密路径，激活人自身已有的智慧

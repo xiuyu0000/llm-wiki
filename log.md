@@ -5,6 +5,18 @@
 > 操作类型：ingest, update, query, lint, create, archive, delete
 > 当条目超过 500 条时轮换：重命名为 `log-YYYY.md`，新建空白文件。
 
+## [2026-08-14] ingest | Ingested Polyvagal Theory from RSS scan
+- Source:
+  - raw/articles/polyvagal-theory-themarginalian-2026-08-05.md
+- Concept created:
+  - concepts/polyvagal-theory.md
+- Backlinks updated:
+  - concepts/somatic-regulation.md
+  - concepts/predictive-mind.md
+  - concepts/gut-decision-matrix.md
+- Updated index.md (15 → 16 pages)
+- Classification: 26 newly discovered articles (AoM 8 + Marginalian 18 + Ness Labs 0); 1 A-level ingested, 2 B-level flagged for user review, 23 C-level skipped.
+
 ## [2026-08-01] ingest | Ingested Abilene Paradox concept from RSS scan
 - Source:
   - raw/articles/abilene-paradox-artofmanliness-2026-07-27.md

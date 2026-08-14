@@ -1,7 +1,7 @@
 ---
 title: Somatic Regulation
 created: 2026-04-24
-updated: 2026-04-24
+updated: 2026-08-14
 type: concept
 tags: [productivity, emotions, mental-health, body-first]
 sources: [raw/articles/somatic-regulation-nesslabs-2026-01-15.md]
@@ -47,6 +47,7 @@ After shifting state, spend 1-2 sentences reflecting: what kind of stuckness was
 
 ## Related Concepts
 
+- [[polyvagal-theory]] — 腹侧 / 背侧迷走与「叙事跟随状态」：本页操作层的神经机制
 - [[devotion-friction-matrix]] — when stuckness is about friction rather than nervous system state
 - [[Metacognition]] — the reflective layer that makes somatic regulation a learning system
 - [[tiny-experiments]] — the protocol for testing which somatic interventions work for you

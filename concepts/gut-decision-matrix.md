@@ -1,7 +1,7 @@
 ---
 title: Gut Decision Matrix
 created: 2026-04-24
-updated: 2026-04-24
+updated: 2026-08-14
 type: concept
 tags: [decision-making, intuition, instinct, mental-models]
 sources: [raw/articles/gut-decision-matrix-nesslabs-2026-03-11.md]
@@ -35,3 +35,4 @@ Knowledge workers constantly make decisions without full information. The matrix
 
 - [[Metacognition]] — the broader practice of monitoring your own thinking processes
 - [[tiny-experiments]] — when a decision is unclear, experiments can test hypotheses before committing
+- [[polyvagal-theory]] — neuroception can masquerade as instinct; ventral safety is a prerequisite for usable intuition

@@ -1,7 +1,7 @@
 ---
 title: Predictive Mind
 created: 2026-04-24
-updated: 2026-04-24
+updated: 2026-08-14
 type: concept
 tags: [cognitive-science, neuroscience, perception, attention, mental-models]
 sources: [raw/articles/experience-machine-andy-clark-marginalian-2026-04-19.md]
@@ -55,3 +55,4 @@ For personal knowledge management:
 - [[Metacognition]] — monitoring the gap between predictions and outcomes
 - [[Attention]] — attention itself is shaped by predictions, not just a neutral lens
 - [[creative-forgetting]] — memory reconstruction is driven by the brain's top-down predictive mechanics rather than exact static recall
+- [[polyvagal-theory]] — neuroception is a body-first prediction of safety/danger that precedes the cortical prediction loop
